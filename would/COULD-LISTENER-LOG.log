@@ -1,3 +1,4 @@
+2026-12-01 08:28 UTC | hawkinsnz | WRITE_OK       | in=18 out=1948 cacheR=160247 cacheC=22089 cost=$0.1316 | session=38% week=59% | 0/0 entries committed
 2026-11-29 23:53 UTC | hawkinsnz | WRITE_FAIL     | --- | --- | skill error: Command failed: claude --dangerously-skip-permissions --print --output-format json /ts-web/could-update-md hawkinsnz
 War
 2026-11-28 23:31 UTC | hawkinsnz | WRITE_FAIL     | --- | --- | skill error: Command failed: claude --dangerously-skip-permissions --print --output-format json /ts-web/could-update-md hawkinsnz
